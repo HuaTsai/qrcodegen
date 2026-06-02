@@ -7,8 +7,8 @@ Build a dynamic QR code system where:
 - [/] Users can modify the target URL after QR code creation
 - [x] Users can delete a QR code (soft delete)
 - [ ] Users can optionally set an expiration timestamp on create or update
-- [x] Deleted or expired links return appropriate HTTP status codes
-- [ ] URL validation: format check, normalization, malicious URL blocking
+- [/] Deleted or expired links return appropriate HTTP status codes
+- [/] URL validation: format check, normalization, malicious URL blocking
 
 ## Design Questions
 
