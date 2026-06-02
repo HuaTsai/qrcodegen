@@ -1,0 +1,36 @@
+[project]
+name = "qrcodegen"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.136.3",
+    "pydantic-settings>=2.14.1",
+    "qrcode[pil]>=8.2",
+    "sqlalchemy>=2.0.50",
+    "uvicorn>=0.48.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.15",
+    "isort>=8.0.1",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+
+[tool.ruff]
+line-length = 100
+lint.extend-select = ["E", "W", "F", "I", "C", "B", "N", "UP", "ANN"]
+lint.ignore = ["E501"]
+
+[tool.ruff.lint.flake8-annotations]
+suppress-none-returning = true
+
+[tool.ruff.format]
+quote-style = "double"
+
+
