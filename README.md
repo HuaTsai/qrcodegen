@@ -1,13 +1,14 @@
 ## System Requirements
 
 Build a dynamic QR code system where:
-- Users submit a long URL and get back a short URL token + QR code image
-- The QR code encodes a short URL that redirects (302) to the original URL via your server
-- Users can modify the target URL after QR code creation
-- Users can delete a QR code (soft delete)
-- Users can optionally set an expiration timestamp on create or update
-- Deleted or expired links return appropriate HTTP status codes
-- URL validation: format check, normalization, malicious URL blocking
+
+- [x] Users submit a long URL and get back a short URL token + QR code image
+- [x] The QR code encodes a short URL that redirects (302) to the original URL via your server
+- [/] Users can modify the target URL after QR code creation
+- [x] Users can delete a QR code (soft delete)
+- [ ] Users can optionally set an expiration timestamp on create or update
+- [x] Deleted or expired links return appropriate HTTP status codes
+- [ ] URL validation: format check, normalization, malicious URL blocking
 
 ## Design Questions
 
